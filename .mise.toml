@@ -1,0 +1,11 @@
+[env]
+_.file = [
+    'docker.env',
+    'uv.env',
+    '.envrc'
+]
+
+[tools]
+node = "22.20.0"
+pre-commit = "4.2.0"
+uv = "0.7.3"

@@ -1,0 +1,7 @@
+[project]
+name = "dbeaver-password-decryptor"
+version = "1.0.0"
+description = "A tool to decrypt DBeaver stored passwords."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["pycryptodome"]
